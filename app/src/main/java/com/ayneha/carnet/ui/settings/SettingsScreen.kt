@@ -289,6 +289,17 @@ fun SettingsScreen(repo: NoteRepository, onBack: () -> Unit) {
                     }
                 }
             }
+
+            // Réglages du clavier AYNEHA (vibration, « Mon dictionnaire » de l'aide à la saisie).
+            Spacer(Modifier.height(16.dp))
+            OutlinedButton(
+                onClick = {
+                    context.startActivity(android.content.Intent(context, com.ayneha.keyboard.SettingsActivity::class.java))
+                },
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                Text("⌨️ ⚙️", fontSize = 20.sp)
+            }
         }
     }
 }
